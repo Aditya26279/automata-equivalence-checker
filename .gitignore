@@ -1,0 +1,7 @@
+# Local scripts, screenshots, and browser profiles
+/work/
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+Desktop.ini
